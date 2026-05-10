@@ -1,1 +1,50 @@
-heloo
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Beautiplace Shop</title>
+    
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <style>
+        /* Стили для того, чтобы приложение не "прыгало" при загрузке */
+        body {
+            --bg-color: #fff;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: #000;
+            /* Убираем выделение текста и синие рамки при нажатии на мобильных устройствах */
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        #root {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Заглушка-лоадер до момента загрузки React */
+        .loading-screen {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: sans-serif;
+            font-size: 18px;
+            color: #d4a373;
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="loading-screen">Beautiplace загружается...</div>
+    </div>
+
+    </body>
+</html>
